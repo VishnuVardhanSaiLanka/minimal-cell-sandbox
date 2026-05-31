@@ -1,0 +1,4 @@
+organism: minimal_toy
+perturbations:
+  - type: knockout
+    gene: ribosomal_core

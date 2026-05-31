@@ -1,0 +1,8 @@
+organism: minimal_toy
+perturbations:
+  - type: nutrient
+    nutrient: glucose
+    availability: 1.25
+  - type: nutrient
+    nutrient: amino_acids
+    availability: 1.15

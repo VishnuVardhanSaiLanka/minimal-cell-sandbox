@@ -1,0 +1,5 @@
+organism: minimal_toy
+perturbations:
+  - type: synthetic
+    target: division
+    factor: 0.3
